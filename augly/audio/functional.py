@@ -127,6 +127,7 @@ def add_background_noise(
             function_name="add_background_noise",
             dst_audio=aug_audio,
             dst_sample_rate=sample_rate,
+            # pyrefly: ignore [unbound-name]
             **func_kwargs,
         )
 
