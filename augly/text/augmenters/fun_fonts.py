@@ -73,6 +73,7 @@ class FunFontsAugmenter(Augmenter):
             font_dictionary = json.load(text_file)
             return list(font_dictionary.values())
 
+        # pyrefly: ignore [unreachable]
         return []
 
     @classmethod
@@ -92,6 +93,7 @@ class FunFontsAugmenter(Augmenter):
         ), "Expected 'method' to be a value defined in nlpaug.util.method.Method"
 
         if isinstance(font, str):
+            # pyrefly: ignore [string-as-iterable]
             return font.join(text) + font if method == Method.WORD else text + font
 
         if isinstance(font, dict):
