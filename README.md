@@ -74,6 +74,12 @@ Or if you aren't using conda:
 sudo apt-get install python3-magic
 ```
 
+On macOS, `pip` installs the `python-magic` package but not the `libmagic` C library that it loads, so importing AugLy modules (e.g. `import augly.text`) fails with `ImportError: failed to find libmagic.  Check your installation`. You can install `libmagic` with Homebrew:
+```bash
+brew install libmagic
+```
+Afterwards, `python -c "import magic"` should run without an error.
+
 ## Documentation
 
 Check out our [documentation](https://augly.readthedocs.io/en/latest/) on ReadtheDocs!
